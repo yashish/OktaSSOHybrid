@@ -64,9 +64,7 @@ To incorporate SSO for federated users into your ASP.NET Web Forms application u
 
 ---
 
-Would you like a sample Web.config and code snippet to show how to wire up OIDC in ASP.NET Web Forms? Or a flow diagram to visualize the login paths?
-
-Great! Here's how you can integrate **OIDC-based SSO** into your ASP.NET Web Forms application using Okta. This approach replaces your manual login page with a secure redirect flow that supports federated identity providers.
+How to can integrate **OIDC-based SSO** into your ASP.NET Web Forms application using Okta. This approach replaces a manual login page with a secure redirect flow that supports federated identity providers.
 
 ---
 
@@ -184,11 +182,7 @@ If you want to authorize based on Okta groups:
 
 ---
 
-Would you like a visual flow diagram for this login process or a sample callback handler to complete the flow?
-
-Excellent follow-up, Ashish. Let's break this into two parts: **why the callback handler is needed**, and then a **sample implementation** plus a **visual flow diagram**.
-
----
+Sample callback handler to complete the flow
 
 ## 🧠 Why You Need a Callback Handler
 
@@ -277,9 +271,7 @@ Here’s a simplified flow:
 
 ---
 
-Would you like me to sketch out a modular `UserHasAccess` implementation that maps Okta claims to your internal permission model? Or help you wire this into your existing Web Forms login flow?
-
-
+Note: You can also map Okta claims to your internal permission model
 
 To wire Okta OIDC SSO into your existing ASP.NET Web Forms login flow, follow these steps:
 
@@ -366,8 +358,7 @@ public class Startup
 }
 
 This setup replaces your login page with Okta SSO, validates users via federated identity, and checks permissions locally before granting access.
-
-ve suggested a full integration plan to wire Okta OIDC SSO into your existing Web Forms login flow. It replaces manual credential validation with a secure redirect to Okta, handles token exchange in a callback page, and checks user permissions before granting access. Let me know if you'd like help mapping Okta groups to internal roles or refactoring your legacy login logic.
+It replaces manual credential validation with a secure redirect to Okta, handles token exchange in a callback page, and checks user permissions before granting access. 
 
 To wire Okta OIDC SSO into your existing ASP.NET Web Forms login flow, follow these steps:
 
